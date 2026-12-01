@@ -25,7 +25,7 @@ Tip: Use your calendar to set aside this time as "focus time" and communicate it
 
 <h3>2. Eat That Frog First Thing in the Morning</h3>
 
-This strategy comes from Brian Tracy's famous concept: <a href="https://amzn.to/4gX90lc">Eat That Frog</a>. The idea is simple — tackle the most important and often the most difficult task first thing in the morning. 
+This strategy comes from Brian Tracy's famous concept: <a href="https://amzn.to/4gX90lc">Eat That Frog</a>. The idea is simple: tackle the most important and often the most difficult task first thing in the morning. 
 
 It is important to identify the task day before! Then, without checking emails, messages, or getting sidetracked by other projects, dive right into it when you start your day.
 

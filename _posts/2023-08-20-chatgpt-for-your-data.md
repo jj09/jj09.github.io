@@ -14,7 +14,7 @@ permalink: "/chatgpt-for-your-data/"
 
 <img src="{{ site.baseurl }}/assets/2023/data-information-knowledge-insight-wisdom.jpeg" alt="Data, information, knowledge, insight, wisdom" title="Data, information, knowledge, insight, wisdom" />
 
-The everyday need to extract information from documents isn't exclusive to analysts or data scientists—it's a common requirement for all knowledge workers. Thanks to Large Language Models (LLMs), [embeddings](https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526), and [vector databases](https://www.pinecone.io/learn/vector-database/) you can create a ChatBot, which can answer your questions about a particular set of data.
+The everyday need to extract information from documents isn't exclusive to analysts or data scientists. It's a common requirement for all knowledge workers. Thanks to Large Language Models (LLMs), [embeddings](https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526), and [vector databases](https://www.pinecone.io/learn/vector-database/) you can create a ChatBot, which can answer your questions about a particular set of data.
 
 It's a very powerful use case for building knowledge bases. Imagine that you want to become a triathlete. You probably have 100s of questions about how to even start. There are a lot of resources online to find answers, but it would be much better if you could just ask your questions and get answers right away.
 
